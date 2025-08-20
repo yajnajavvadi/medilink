@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LifeLine – Smart Emergency Response</title>
+  <meta name="description" content="A concept website to reduce delays in emergency medical care by integrating ambulances, traffic systems, and hospitals in real time." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">LifeLine</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#root-cause">Root Cause</a></li>
+          <li><a href="#solution">Solution</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#demo">Demo</a></li>
+        </ul>
+      </nav>
+      <a class="btn primary" href="#contact">Get Involved</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Smart Emergency Response for Faster, Safer Care</h1>
+        <p class="lead">
+          “In India, thousands of patients lose their lives every year because ambulances arrive late
+          or hospitals are not prepared in time. The delay in critical minutes often decides between life and death.”
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#solution">See the Solution</a>
+          <a class="btn ghost" href="#problem">Understand the Problem</a>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="num">60%+</span>
+            <span class="label">Delays from traffic & routing</span>
+          </div>
+          <div class="stat">
+            <span class="num">Golden Hour</span>
+            <span class="label">Every minute matters</span>
+          </div>
+          <div class="stat">
+            <span class="num">3x</span>
+            <span class="label">Faster coordination goal</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card" role="img" aria-label="Illustration showing an ambulance navigating to a hospital via optimal route">
+        <div class="map-sim">
+          <div class="pin hospital">🏥</div>
+          <div class="pin ambulance">🚑</div>
+          <div class="route"></div>
+        </div>
+        <p class="mini">Prototype concept: integrated ambulance ↔ traffic ↔ hospital</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section id="problem" class="section">
+    <div class="container">
+      <h2>The Problem</h2>
+      <p class="big">
+        Emergency response is slowed by fragmented systems. Ambulances, traffic authorities, and hospitals
+        operate on separate channels—creating blind spots and precious time lost during critical cases.
+      </p>
+      <div class="cards three">
+        <article class="card">
+          <h3>Traffic Jams</h3>
+          <p>Ambulances get stuck without priority routing or live signal coordination.</p>
+        </article>
+        <article class="card">
+          <h3>Late Hospital Prep</h3>
+          <p>Hospitals aren’t alerted early about incoming cases or patient status.</p>
+        </article>
+        <article class="card">
+          <h3>Zero Visibility</h3>
+          <p>Families and care teams can’t track ETA, causing stress and delays in care setup.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Root Cause -->
+  <section id="root-cause" class="section soft">
+    <div class="container">
+      <h2>Root Cause</h2>
+      <p class="big emphasis">
+        No real-time integration between <strong>ambulances</strong>, <strong>traffic</strong>, and <strong>hospitals</strong>,
+        causing delays in routing and preparation during emergencies.
+      </p>
+      <ul class="list-check">
+        <li>Isolated systems & manual phone calls</li>
+        <li>No shared, live data for routing or bed readiness</li>
+        <li>Inconsistent protocols across regions</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section id="solution" class="section">
+    <div class="container">
+      <h2>Our Solution: <span class="brand-inline">LifeLine</span></h2>
+      <p class="big">
+        A real-time digital platform that connects ambulances, traffic control, and hospitals on one integrated system.
+      </p>
+
+      <div class="cards four">
+        <article class="card">
+          <div class="icon">📍</div>
+          <h3>Live GPS Tracking</h3>
+          <p>Ambulances share live location to coordinate faster handoffs.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🚦</div>
+          <h3>Smart Routing</h3>
+          <p>Optimized routes using traffic data and signal priority.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🏥</div>
+          <h3>Hospital Alerts</h3>
+          <p>Hospitals receive ETA and patient summary to prep early.</p>
+        </article>
+        <article class="card">
+          <div class="icon">👨‍👩‍👧</div>
+          <h3>Family Tracking</h3>
+          <p>View ETA safely and reduce anxiety during emergencies.</p>
+        </article>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#demo">View Prototype</a>
+        <a class="btn ghost" href="#impact">See Impact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section soft">
+    <div class="container">
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li><span>1</span> Ambulance triggers an emergency case in the app.</li>
+        <li><span>2</span> LifeLine fetches live traffic and calculates the fastest route.</li>
+        <li><span>3</span> Hospital receives ETA + patient summary to prepare resources.</li>
+        <li><span>4</span> Family can view a secure, read-only live ETA link.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="section">
+    <div class="container">
+      <h2>Impact</h2>
+      <div class="cards three">
+        <article class="card kpi">
+          <h3>⏱️ Response Time</h3>
+          <p>Reduce delays in the golden hour by coordinated routing.</p>
+        </article>
+        <article class="card kpi">
+          <h3>🏥 Readiness</h3>
+          <p>Hospitals prepare earlier → better outcomes on arrival.</p>
+        </article>
+        <article class="card kpi">
+          <h3>💙 Trust</h3>
+          <p>Transparent tracking reduces stress for families.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo / Placeholder -->
+  <section id="demo" class="section soft">
+    <div class="container">
+      <h2>Prototype Demo</h2>
+      <p class="big">Embed your map or video demo here. For now, this is a placeholder panel.</p>
+      <div class="demo-box" role="img" aria-label="Demo placeholder surface for map or video">
+        <div class="demo-grid">
+          <div class="demo-cell">Map / Video</div>
+          <div class="demo-cell">ETA Panel</div>
+          <div class="demo-cell">Hospital Alert</div>
+          <div class="demo-cell">Case Summary</div>
+        </div>
+      </div>
+      <p class="mini">
+        Tip: You can later replace this with a Google Maps embed or your own prototype screen.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="section">
+    <div class="container contact">
+      <h2>Get Involved</h2>
+      <p class="big">Are you a student, mentor, or hospital partner? Let’s collaborate and save lives.</p>
+      <a class="btn primary" href="mailto:youremail@example.com">Email Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2025 LifeLine • Built for Pivot Hackathon</p>
+      <nav aria-label="Footer">
+        <a href="#home">Top</a>
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#impact">Impact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>s
